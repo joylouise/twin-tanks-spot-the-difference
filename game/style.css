@@ -1,0 +1,26 @@
+/* Twin Tanks page shell: deep-sea backdrop, the canvas carries the whole game. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: radial-gradient(1200px 700px at 50% -10%, #164e6b 0%, #0a2e44 45%, #04182a 100%);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  color: #dff3ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+#stage { position: relative; line-height: 0; }
+#game {
+  width: min(100vw, calc(100vh * 1.6));
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(140, 220, 255, 0.25);
+  cursor: crosshair;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback { display: none; line-height: 1.4; }
